@@ -1,4 +1,32 @@
+# Secrets
 .env
-articles/
+.env.*
+!.env.sample
+
+# Virtual environments and libraries
+.venv/
+venv/
+env/
+node_modules/
+
+# Python cache and build output
 __pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
 .pytest_cache/
+
+# Generated data
+articles/
+*.log
+
+# Test brief and archives
+*.pdf
+*.zip
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
