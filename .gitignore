@@ -30,3 +30,6 @@ articles/
 .idea/
 .DS_Store
 Thumbs.db
+
+#excluded folders
+experiments/
