@@ -11,6 +11,7 @@ NOISE = "script, style, nav, iframe[src*='ads']"
 def slug(article: Article) -> str:
     tail = article.url.rstrip("/").rsplit("/", 1)[-1]
     cleaned = re.sub(r"[^a-z0-9]+", "-", tail.lower()).strip("-")
+    cleaned = re.sub(r"^\d+-?", "", cleaned)  # drop the Zendesk ID prefix
     return cleaned or str(article.id)
 
 

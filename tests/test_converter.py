@@ -10,7 +10,7 @@ ARTICLE = Article(
 
 
 def test_slug():
-    assert slug(ARTICLE) == "1-add-a-video"
+    assert slug(ARTICLE) == "add-a-video"
 
 
 def test_markdown_keeps_structure():
