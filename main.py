@@ -1,3 +1,4 @@
+"""Entry point: scrape, convert, save. Run with: python main.py"""
 import os
 from pathlib import Path
 
@@ -5,9 +6,11 @@ from converter import slug, to_markdown
 from models import ArticleSource
 from scraper import API_URL, ZendeskSource
 
-DEFAULT_LIMIT = 50  # Set the capped articles fetched at 50. Can run: Set MAX_ARTICLES=0 in order to remove the cap
+DEFAULT_LIMIT = 50  # SET MAX_ARTICLES=0 to remove the cap
 
 
+# Takes any ArticleSource, so it can be tested without the network.
+# Returns how many files were written.
 def run(source: ArticleSource, out_dir: Path) -> int:
     out_dir.mkdir(exist_ok=True)
     names: set[str] = set()
@@ -22,10 +25,12 @@ def run(source: ArticleSource, out_dir: Path) -> int:
 
 
 if __name__ == "__main__":
+    # The MAX_ARTICLES environment variable overrides the default cap.
     limit = int(os.environ.get("MAX_ARTICLES", DEFAULT_LIMIT))
     print(f"source={API_URL}")
     print(f"limit={limit or 'none'}")
     total = run(ZendeskSource(limit=limit or None), Path("articles"))
     print(f"scraped={total}")
+    # The test requires at least 30 articles; fail with a non-zero exit code.
     if total < 30:
         raise SystemExit("Expected at least 30 articles")
