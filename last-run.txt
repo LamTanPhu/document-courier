@@ -1,0 +1,18 @@
+started: Fri Dec 25 14:26:33 +07 2026
+scraped=399
+store=vs_6b2cf022900081918a3783258d1946ce
+{"added": 0, "updated": 0, "skipped": 399, "failed": 0, "chunks_estimated": 0}
+exit code: 0
+finished: Fri Dec 25 14:26:51 +07 2026
+started: Sat Dec 26 02:00:01 +07 2026
+scraped=399
+store=vs_6b2cf022900081918a3783258d1946ce
+{"added": 0, "updated": 0, "skipped": 399, "failed": 0, "chunks_estimated": 0}
+exit code: 0
+finished: Sat Dec 26 02:00:22 +07 2026
+started: Sat Dec 26 09:45:14 +07 2026
+scraped=399
+store=vs_6b2cf022900081918a3783258d1946ce
+{"added": 0, "updated": 0, "skipped": 399, "failed": 0, "chunks_estimated": 0}
+exit code: 0
+finished: Sat Dec 26 09:45:33 +07 2026
